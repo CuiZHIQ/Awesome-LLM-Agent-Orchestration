@@ -486,6 +486,9 @@ If you only read twelve papers first:
 7. **[LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing](https://aclanthology.org/2026.findings-acl.1881/)** — Findings of ACL 2026. `router-benchmark`
     - Large routing benchmark for model-selection research.
 
+8. **[Over-Searching in Search-Augmented Large Language Models](https://aclanthology.org/2026.eacl-long.361/)** — EACL 2026 (Oral). `tool-use` `benchmark`
+    - Evaluates unnecessary search invocation across single-turn and multi-turn queries, introduces the Tokens Per Correctness (TPC) metric and OverSearchQA benchmark, and analyzes query- and retrieval-level mitigations for selective search dispatch.
+
 ---
 
 ## Resources
