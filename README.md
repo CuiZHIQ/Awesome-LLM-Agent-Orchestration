@@ -409,6 +409,7 @@ If you only read twelve papers first:
 | **[Budget-Aware Tool Use Enables Effective Agent Scaling](https://arxiv.org/abs/2511.17006)** | COLM 2026 | Runtime budget tracker and adaptive test-time scaling for tool-augmented agents. |
 | **[StateBridge](https://arxiv.org/abs/2608.13317)** | COLM 2026 | Hidden-state alignment for training-free latent agent communication. |
 | **[Meta-Harness](https://arxiv.org/abs/2603.28052)** | COLM 2026 | Outer-loop optimization over context, retrieval, and harness code for agent systems. |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 **Earlier related work**
 
